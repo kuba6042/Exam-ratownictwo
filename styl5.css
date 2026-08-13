@@ -1,0 +1,50 @@
+body {
+    font-family: Georgia;
+}
+
+#baner1,
+#baner2,
+#baner3,
+#stopka1,
+#stopka2,
+#stopka3 {
+    background: sienna;
+    color: white;
+    float: left;
+    height: 150px;
+}
+
+#baner1,
+#stopka1 {
+    width: 40%;
+}
+
+#baner2,
+#stopka2 {
+    width: 50%;
+    font-size: 150%;
+}
+
+#baner3,
+#stopka3 {
+    width: 10%;
+    text-align: center;
+}
+
+#blok_glowny {
+    background: tan;
+    padding: 100px;
+}
+
+a {
+    border: 1px dashed sienna;
+    background: tan;
+    color: sienna;
+    padding: 40px;
+    height: 150px;
+    line-height: 150px;
+}
+
+li {
+    list-style-type: circle;
+}
